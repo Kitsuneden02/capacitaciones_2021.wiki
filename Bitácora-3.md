@@ -10,7 +10,8 @@ Lo primero (y lo más complejo) por hacer era localizar un rango de color para q
 
 Una vez que logré que el patito se reconociera, me percaté que al solo usar el color amarillo solo mostraba el cuerpo, por mi curiosidad quise llegar más allá y me puse la meta de intentar que reconociera el cuerpo como el pico del patito.
 Para llevar esto a cabo decidí dejar de lado el filtro para amarillo y hacer otro para el naranja, esto con el fin de tener un reconocimiento apropiado del color naranja antes de intentar juntar ambos. Con el rango de color para el naranja repetí el mismo procedimiento que con el color amarillo, obteniendo el resultado esperado.
-Una vez que tenía los rangos de colores para el amarillo y naranja, ahora era necesario juntar ambos de alguna forma. Indagando sobre el uso de OpenCV encontré la función cv2.bitwise_or() la cual me permitía fusionar mascaras (justamente lo que necesitaba), así que hice dos mascaras con cada color para posteriormente fusionarlas en una sola con la función anteriormente mencionada, esta nueva máscara sería la que utilizaría para hacer el filtrado.
+
+Obtenidos los rangos de colores para el amarillo y naranja, ahora era necesario juntar ambos de alguna forma. Indagando sobre el uso de OpenCV encontré la función cv2.bitwise_or() la cual me permitía fusionar mascaras (justamente lo que necesitaba), así que hice dos mascaras con cada color para posteriormente fusionarlas en una sola con la función anteriormente mencionada, esta nueva máscara sería la que utilizaría para hacer el filtrado.
 
 ***
 # Resultados

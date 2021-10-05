@@ -1,1 +1,1 @@
-Welcome to the capacitaciones_2021 wiki!
+![](https://pbs.twimg.com/media/Epnrr0wXMAgIHLC.jpg)
